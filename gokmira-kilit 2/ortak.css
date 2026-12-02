@@ -1,0 +1,13 @@
+/* başlat paneli */
+.kurulum { position: fixed; inset: 0; z-index: 20; background: #000; display: flex; align-items: center; justify-content: center; }
+.kurulum[hidden] { display: none; }
+.kur-kutu { width: min(88%, 340px); color: #fff; font-family: -apple-system, Roboto, Arial, sans-serif; text-align: center; }
+.kur-kutu b { display: block; font-size: 18px; margin-bottom: 16px; }
+.sure-liste { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.sure-liste button { border: 0; border-radius: 10px; padding: 12px 0; background: #26262e; color: #fff; font-size: 15px; font-weight: 600; font-family: inherit; }
+.sure-liste button.secili { background: #6b5bd2; }
+.baslat { width: 100%; margin-top: 16px; padding: 16px; border: 0; border-radius: 12px; background: #fff; color: #000; font-size: 17px; font-weight: 700; font-family: inherit; }
+.kur-kutu small { display: block; margin-top: 14px; color: #8a8a96; font-size: 13px; line-height: 1.45; }
+.siyah { position: absolute; inset: 0; background: #000; z-index: 9; transition: opacity .4s ease; pointer-events: none; }
+.siyah.acik { opacity: 0; }
+html, body { overscroll-behavior: none; touch-action: manipulation; }

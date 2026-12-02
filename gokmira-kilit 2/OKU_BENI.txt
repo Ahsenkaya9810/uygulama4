@@ -1,0 +1,27 @@
+GÖKMİRA KİLİT EKRANI — Android + iPhone 13 (saat 10:47)
+
+SAYFALAR:  android.html  ·  iphone.html  (index.html ikisini listeler, çekimde kullanılmaz)
+
+KURULUM (bir kez, https adresinden)
+- iPhone 13: Safari ile iphone.html'i açın > Paylaş ⬆ > "Ana Ekrana Ekle" > ana ekrandaki Gökmira ikonundan açın.
+- Android: Chrome ile android.html'i açın > ⋮ > "Ana ekrana ekle" / "Uygulamayı yükle" > ikondan açın.
+
+ÇEKİMDE
+- Sayfa açılınca süreyi seçin (Hemen / 3 / 5 / 10 / 20 / 30 / 60 sn) > "Başlat".
+- Ekran kararır. Süre dolunca KENDİLİĞİNDEN yanar ve bildirim gelir (ses + titreşim). Dokunmanıza gerek yok.
+- Tekrar çekim: ekrana iki kez dokunun > panel geri gelir > "Başlat".
+
+IPHONE'DA ALTTA LİNK ÇUBUĞU ÇIKIYORSA
+- Eski kısayolu silin (ikona basılı tut > Yer İşaretini/Uygulamayı Sil).
+- SAFARI'de açın (Chrome değil) > Paylaş ⬆ > "Ana Ekrana Ekle".
+- Açılan pencerede "Web Uygulaması olarak aç" seçeneği varsa AÇIK olsun > Ekle.
+- Ana ekrandaki Gökmira ikonundan açın; alt ve üst link çubuğu çıkmaz.
+
+IPHONE NOTU
+- iPhone, ana ekrandan açılan sayfalarda en üstteki küçük durum çubuğunu (saat/pil) kendisi gösterir; bu kapatılamaz.
+  Kadrajda görünmemesi için üst kenar dışarıda kalacak şekilde çekin ya da kurguda kapatın.
+- iPhone titreşimi desteklemez. Ses, telefon sessizde değilse çalar.
+
+DÜZENLEME
+- Yazılar, saat (10:47), tarih, varsayılan süre: veri.js  (saat istemezseniz saat: "")     Görünüm: android.css / iphone.css     Çalışma: kilit.js
+- Duvar kağıdı: Android duvar-android.jpg · iPhone duvar-iphone.jpg (özgün, telifsiz)    İkon: ikon-192.png (iPhone için apple-touch-icon.png)
